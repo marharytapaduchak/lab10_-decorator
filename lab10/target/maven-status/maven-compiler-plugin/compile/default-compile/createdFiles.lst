@@ -1,0 +1,7 @@
+ucu/edu/ua/Main.class
+ucu/edu/ua/SmartDocument.class
+ucu/edu/ua/CachedDocument.class
+ucu/edu/ua/SQLiteInjector.class
+ucu/edu/ua/Document.class
+ucu/edu/ua/AbstractDecorator.class
+ucu/edu/ua/TimedDocument.class
